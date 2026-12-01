@@ -1,0 +1,20 @@
+{
+  "name": "lark",
+  "package": "lark",
+  "version": "1.0.0",
+  "title": "مكتبة lark — محلل القواعد للغة APL",
+  "description": "محلل القواعد. كلمات عربية للغة APL تلف حزمة lark.",
+  "entry": "lark_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lark"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lark"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lark"
+}
